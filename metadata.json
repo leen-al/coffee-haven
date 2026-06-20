@@ -1,0 +1,6 @@
+{
+  "name": "Coffee Haven",
+  "description": "An elegant, handcrafted landing page for Coffee Haven — Crafted for Your Moment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
